@@ -1,0 +1,64 @@
+---
+name: do-the-git-thing
+description: "Align, reframe, and ship agent-built work. Use when vibe-coding a prototype or a game, when a prompt is rough or could mean more than one thing, when parallel agents need one git checkpoint, or when a repeated agent mistake should become a deterministic check."
+---
+
+Fix the inner loop before you scale the outer loop.
+
+Step 1 opens a new session and any turn where the goal drifts. A correction inside an accepted prompt continues at the build step it changes. Edits, commits, and new agent tasks wait until the user has accepted the restatement and, when step 2 fired, the rewritten prompt.
+
+## Align
+
+### 1. In your own words
+
+Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use the user's language. `/in-your-own-words` is this step.
+
+**Done when:** the user confirms the restatement, or corrects it and your restatement of that correction matches what they just said.
+
+### 2. Reframe
+
+When the confirmed intent is informal, ambiguous, or could name more than one problem, follow [`references/reframe.md`](references/reframe.md) and hand back one rewritten prompt.
+
+**Done when:** the user accepts that prompt or edits it, and later steps use those words. When the intent is already one precise problem, later steps use it as the accepted prompt.
+
+## Build
+
+### 3. Checkpoint
+
+When the project has no git baseline, the tree is an uncommitted experiment, or workers are on different commits, follow [`references/checkpoint.md`](references/checkpoint.md).
+
+**Done when:** the working state is committed, every active worker is on that commit, and rollback is one command.
+
+### 4. Core loop
+
+Build the smallest playable or runnable core loop before polish, styling, or surrounding infrastructure. When the direction is still open, build 3 to 5 separate scrappy prototypes and let the user pick. Expose the constants that change the feel (timing, forces, thresholds, layout) on a live debug surface, such as an F5 panel. Anchor the target to a concrete reference the user can point at: an image, a recording, or a working example. After each prototype, ask whether the core experience actually works.
+
+**Done when:** the loop runs end to end, those constants are tunable while it runs, a reference or an explicit acceptance target exists, and the user has judged the loop before polish starts.
+
+### 5. Evidence
+
+Run the artifact. Tests, screenshots, recordings, DevTools traces, and state diagrams are the proof that behavior matches the accepted prompt and the reference.
+
+**Done when:** that evidence covers each behavior the accepted prompt names.
+
+## Keep
+
+### 6. Pyramid
+
+When a fix corrects a class of mistake, follow [`references/trust-pyramid.md`](references/trust-pyramid.md). Climb in order: codebase design, static checks, runtime or formal evidence, prose last.
+
+**Done when:** the class is blocked by structure, types, lint, or a test, or it is a judgment call written as one prose rule. In the area you touched, the remaining examples match the new rule.
+
+### 7. Bible
+
+Keep one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the core loop, the accepted vocabulary, the references, and a feature map of the user-facing surfaces. Put a repeated correction into a skill or a CLI at the highest pyramid layer that can hold it.
+
+**Done when:** a new session can orient from the bible in one read, and a repeated correction has a deterministic home when one can exist.
+
+## Standing rules
+
+**Garden.** Every file is a prompt for the next agent. Shipping includes pruning the pattern you replaced, in the area you touched.
+
+**Root cause.** A comment states an invariant that types and names cannot carry. The fix changes the cause. The lint message names the pattern to use.
+
+**Swarm.** Before spawning a second worker, read the Swarm section of [`references/checkpoint.md`](references/checkpoint.md).

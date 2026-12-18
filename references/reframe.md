@@ -1,0 +1,27 @@
+# Reframe
+
+Follow this when step 2 of [`SKILL.md`](../SKILL.md) fires: the confirmed intent is informal, ambiguous, or could name more than one problem.
+
+Hand back one rewritten prompt in the user's language. The build waits until they accept it or edit it.
+
+`/in-your-own-words`, `/reframe`, and `/sharpen` (pstack) are the full versions of steps 1 and 2. When the user invokes one, follow that skill. Otherwise run the form below.
+
+## Form
+
+1. If the words could name more than one problem, list two or three. For each, give the expert term, its meaning in one plain sentence, and the sign that tells it apart. Say which reading their words and their files support, and why.
+2. Rank the terms that would change what gets built. For each, name the part of their request it covers and what it lets them ask an agent for.
+3. In a few lines, add what a specialist would do here that makes the task deeper rather than bigger, the raw material to start from (their files, a reference, the running product), the methods they would use, and what besides you or the user would show the result is right.
+4. Rewrite the request in those terms. Keep the specific intent that pulls the result off the generic average. Name a scope and a look the model can execute cleanly. Leave taste and product choices to the user. Where an experiment can settle a choice, the prompt tells the agent to prototype the options and recommend one from what it observed.
+
+## Example
+
+Rough request: "the light looks bad, make it more real and moody."
+
+- **Global illumination** — light bounces between surfaces. Sign: shadows should pick up the color of nearby walls. Ask: one bounce of indirect light.
+- **Color grading** — the mood is in the final image, not in a new lamp. Sign: they talk about feel, film, or "moody." Ask: a cool-shadow, warm-highlight grade.
+- **Exposure** — how bright the scene reads. Sign: "can't see" or "blown out." Eye adaptation is the timed case: the scene should brighten after a moment in the dark. Ask: two exposures, keep the one where the character stays readable.
+- **Baked lightmap** — lighting computed ahead of time for static surfaces. Sign: they need it cheap and the set does not move. Ask: bake static lights, leave moving objects on direct light.
+
+"Real" plus "moody" supports one bounce plus a grade. The lamp count stays as it is.
+
+Rewritten prompt: "Add one bounce of global illumination and a cool-shadow, warm-highlight grade. Keep the current lamps. Prototype two exposures and recommend the one that keeps the character readable in the dark corner."

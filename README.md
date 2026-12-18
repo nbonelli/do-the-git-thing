@@ -1,0 +1,50 @@
+# do-the-git-thing
+
+> "Install git, whatever git is. Do the git thing."
+
+A skill for building with agents when the prompt is still in everyday words.
+
+The agent restates your goal in its own words, offers one rewritten prompt in the precise terms of the field, then builds the smallest runnable core on a shared git checkpoint and proves it by running it.
+
+## Loop
+
+1. **In your own words** — goals and problem, then wait.
+2. **Reframe** — expert terms for a fuzzy request, then one rewritten prompt. `/reframe` and `/sharpen` are the full versions of this step.
+3. **Checkpoint** — one commit, every worker on it.
+4. **Core loop** — playable or runnable mechanic, live debug constants, a reference you can point at. Polish after you pick.
+5. **Evidence** — tests, captures, traces from the running product.
+6. **Pyramid** — a repeated mistake climbs into the repo: design, then checks, then runtime evidence, prose last.
+7. **Bible** — one short file so the next session starts aligned.
+
+## Install
+
+Once this repo is on GitHub:
+
+```bash
+npx skills add BonelliNathan/do-the-git-thing
+```
+
+Or copy this folder (the one that contains `SKILL.md`) to:
+
+- Cursor: `.cursor/skills/do-the-git-thing/` or `~/.cursor/skills/do-the-git-thing/`
+- Claude Code: `.claude/skills/do-the-git-thing/` or `~/.claude/skills/do-the-git-thing/`
+- Codex: `.agents/skills/do-the-git-thing/` or `~/.agents/skills/do-the-git-thing/`
+
+## Layout
+
+```text
+SKILL.md
+references/reframe.md
+references/checkpoint.md
+references/trust-pyramid.md
+```
+
+`SKILL.md` is what the agent loads. The reference files load only on the step that names them.
+
+## Credit
+
+Practices from xQc's coding streams, Lauren Tan (`@poteto`), Thariq Shihipar, and Thibault Sottiaux. Steps 1 and 2 follow pstack's `/in-your-own-words`, `/reframe`, and `/sharpen`. Written with Matt Pocock's writing-for-agents.
+
+## License
+
+MIT
