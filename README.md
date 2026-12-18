@@ -1,5 +1,3 @@
-[![skills.sh](https://skills.sh/b/nbonelli/do-the-git-thing)](https://skills.sh/nbonelli/do-the-git-thing)
-
 # do-the-git-thing
 
 > "Install git, whatever git is. Do the git thing."
@@ -23,6 +21,8 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 ```bash
 npx skills add nbonelli/do-the-git-thing
 ```
+
+Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 
 Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.1.0`.
 
