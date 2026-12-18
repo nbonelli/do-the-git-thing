@@ -2,7 +2,7 @@
 
 Follow this before every commit. The checkpoint protocol lives in [`checkpoint.md`](checkpoint.md). Garden and Root cause live in [`SKILL.md`](../SKILL.md). This file is how a commit is cut, and what the lines inside it owe clean code.
 
-**Done when:** the commit has one reason, contains only the hunks that reason needs, the message states that reason, the core loop still runs at that commit, and every clean-code rule below holds for the lines the commit adds or changes.
+**Done when:** the commit has one reason, contains only the hunks that reason needs, the message states that reason, the core loop still runs at that commit, and every clean-code rule below holds for the lines the commit keeps. A scrappy prototype commit is done when it has one reason, keeps credentials off the commit, and the prototype runs.
 
 ## One reason
 
@@ -16,6 +16,8 @@ An atomic commit is one reason a reader can revert on its own.
 
 The core loop still runs at that commit. A test-first pair is two commits: the test that names the behavior, then the change that makes it pass. The subject of the first commit says the test is the reason.
 
+A scrappy prototype may be a sketch: one file, short-lived names, constants in one place. The sketch still has one reason, keeps credentials off the commit, and runs. Clean-code rules below apply to the lines you keep after the user picks.
+
 ## History the next agent can read
 
 The log is a prompt. Each subject is a step.
@@ -24,7 +26,7 @@ The commit contains the source that reason needs. Credentials, local env, and bu
 
 An edit outside the reason waits for its own commit.
 
-## Clean code, in the lines this commit touches
+## Clean code, in the lines this commit keeps
 
 - **Names.** A name says what the thing is for, in this field's words.
 - **Functions.** One thing, at one level of abstraction, with few arguments. A boolean flag is two functions.

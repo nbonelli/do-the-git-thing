@@ -7,7 +7,9 @@ Fix the inner loop before you scale the outer loop.
 
 The field is the one the user brought: an interface, a service, a desktop tool, a 3D scene, an edit, a game, or another craft. Use that field's words, its tunable constants, and its notion of a result someone can operate.
 
-Step 1 and step 2 are one message. Step 1 opens a new session and any turn where the goal drifts. A correction inside an accepted prompt continues at the build step it changes. Edits, commits, and new agent tasks wait until the user has accepted that message.
+Step 1 opens a new session and any turn whose goal is a new problem. A correction inside an accepted prompt continues at the build step it changes.
+
+When the request is informal, ambiguous, or could name more than one problem, step 1 and step 2 are one message. Edits, commits, and new agent tasks wait until the user accepts that message. When the request is already one precise problem, step 2 stays quiet and the build starts on this turn.
 
 ## Align
 
@@ -19,9 +21,9 @@ Restate in your own words what you think the user's goals are and what problem t
 
 ### 2. Reframe
 
-On that same turn, when the request is informal, ambiguous, or could name more than one problem, follow [`references/reframe.md`](references/reframe.md). The field's terms and the one rewritten prompt sit in that same message.
+On that same turn, when the request is informal, ambiguous, or could name more than one problem, follow [`references/reframe.md`](references/reframe.md).
 
-**Done when:** that message holds the restatement and, for a fuzzy request, the field's terms plus one rewritten prompt. A request that is already one precise problem adds nothing here, and later steps use the user's words.
+**Done when:** that message holds the restatement, two or three field terms, the reading those words support, and one rewritten prompt. A precise request skips this step, and later steps use the user's words.
 
 ## Build
 
@@ -29,33 +31,33 @@ On that same turn, when the request is informal, ambiguous, or could name more t
 
 When the project has no git baseline, the tree is an uncommitted experiment, or workers are on different commits, follow [`references/checkpoint.md`](references/checkpoint.md).
 
-**Done when:** the working state is committed, every active worker is on that commit, and rollback is one command.
+**Done when:** git exists, mixed dirty work is cut into one-reason commits, the baseline is the latest commit where the core loop runs, every active worker is on that commit, and rollback is one command. A tree that has never been green waits for the first running slice, then that slice becomes the baseline.
 
 ### 4. Core loop
 
-Build the smallest operable core loop before polish or surrounding infrastructure: the click path, command, frame, or scene a person can actually use. When the direction is still open, build 3 to 5 separate scrappy prototypes and let the user pick. Expose the constants that change the result in this field on a live debug surface (a panel, sliders, or flags). Anchor the target to a concrete reference the user can point at: an image, a clip, a recording, or a working example. After each prototype, ask whether the core actually does the job.
+Build the smallest operable core loop before polish or surrounding infrastructure: the click path, command, frame, or scene a person can actually use. When the accepted prompt names the options, build each one as a scrappy prototype. When the direction is still open, build 3 to 5 separate scrappy prototypes. Then ask the user to pick one. Expose the constants that change the result in this field on a live debug surface (a panel, sliders, or flags). Anchor the target to a concrete reference the user can point at: an image, a clip, a recording, or a working example.
 
-**Done when:** the slice runs end to end, those constants are tunable while it runs, a reference or an explicit acceptance target exists, and the user has judged the slice before polish starts.
+**Done when:** each live prototype runs end to end, those constants are tunable while they run, a reference or an explicit acceptance target exists, and the user has picked the slice before polish starts. One accepted reading needs one such slice.
 
 ### 5. Evidence
 
-Put the artifact in operation: the app, the command, the frame, or the cut. Tests, screenshots, recordings, inspector traces, and state diagrams are the proof that behavior matches the accepted prompt and the reference.
+Put the artifact in operation: the app, the command, the frame, or the cut. For each behavior the accepted prompt names, keep one artifact from the running product: a screenshot, a recording, or a test log.
 
-**Done when:** that evidence covers each behavior the accepted prompt names.
+**Done when:** every named behavior has that artifact, and the artifact matches the accepted prompt and the reference.
 
 ## Keep
 
 ### 6. Pyramid
 
-When a fix corrects a class of mistake, follow [`references/trust-pyramid.md`](references/trust-pyramid.md). Climb in order: codebase design, static checks, runtime or formal evidence, prose last.
+When a fix corrects a class of mistake, or you are about to call an area done, follow [`references/trust-pyramid.md`](references/trust-pyramid.md). Climb in order: codebase design, static checks, runtime or formal evidence, prose last.
 
-**Done when:** the class is blocked by structure, types, lint, or a test, or it is a judgment call written as one prose rule. In the area you touched, the remaining examples match the new rule.
+**Done when:** a design boundary exists, the static check that protects it fails on the old pattern, and runtime evidence shows the remaining examples in the touched area match. A judgment call that design, checks, and evidence cannot express is one prose rule.
 
 ### 7. Bible
 
-Keep one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the core loop, the accepted vocabulary, the references, and a feature map of what a person actually operates. Put a repeated correction into a skill or a CLI at the highest pyramid layer that can hold it.
+Before the session ends, write one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the core loop, the accepted vocabulary, the references, and a feature map of what a person actually operates. Put a repeated correction at the highest pyramid layer that can hold it: a design boundary, a static check, a runtime command, then a skill or a CLI.
 
-**Done when:** a new session can orient from the bible in one read, and a repeated correction has a deterministic home when one can exist.
+**Done when:** a new session can orient from the bible in one read, the accepted vocabulary is in that file, and a repeated correction has a deterministic home when one can exist.
 
 ## Standing rules
 

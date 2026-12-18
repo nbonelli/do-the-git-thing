@@ -3,9 +3,10 @@
 Follow this when step 3 of [`SKILL.md`](../SKILL.md) fires: no git baseline, an uncommitted experiment on the tree, or workers on different commits.
 
 1. Initialize or verify git, including when the user does not know git. Say what you did in one plain sentence.
-2. Commit the latest verified working state before spawning or redirecting a worker. Cut that commit with [`commits.md`](commits.md).
-3. Put every active worker on that commit before giving it a new task.
-4. When an experiment breaks the build, return to that commit and continue from the clean tree.
+2. When the tree mixes reasons, cut it into one-reason commits with [`commits.md`](commits.md). A tree whose core loop does not run stays uncommitted until a slice runs.
+3. The baseline is the latest commit where the core loop runs. Land that commit before spawning or redirecting a worker.
+4. Put every active worker on that commit before giving it a new task.
+5. When an experiment breaks the build, return to that commit and continue from the clean tree.
 
 ## Swarm
 

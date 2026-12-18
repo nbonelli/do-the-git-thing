@@ -2,7 +2,7 @@
 
 Follow this when step 6 of [`SKILL.md`](../SKILL.md) fires: a fix corrects a class of mistake, or you are about to call an area done.
 
-Encode the class at the highest layer that can express it. Pair a design boundary with the static check that protects it. Prose is for a judgment call with no expression in design, checks, or evidence.
+Encode the class at the highest layer that can express it. Pair a design boundary with the static check that protects it. Runtime evidence shows the remaining examples match. Prose is for a judgment call with no expression in design, checks, or evidence.
 
 | Layer | Put the fix here | It holds |
 |---|---|---|
@@ -17,7 +17,7 @@ Give a nuance-heavy primitive a narrow API, and call that API from product code.
 
 ## Static checks
 
-Add the check that blocks new occurrences, then garden existing occurrences in the same change. Point the lint message at the approved pattern, as the Root cause rule in [`SKILL.md`](../SKILL.md) requires.
+Garden the existing occurrences, then add the check that blocks new ones, in that order, as one reason when both lock the same class. The commit lands when the core loop runs. Point the lint message at the approved pattern, as the Root cause rule in [`SKILL.md`](../SKILL.md) requires.
 
 ## Runtime evidence
 
