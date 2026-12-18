@@ -1,20 +1,22 @@
 # do-the-git-thing
 
+[![Skills](https://www.skills.sh/b/nbonelli/do-the-git-thing)](https://www.skills.sh/nbonelli/do-the-git-thing)
+
 > "Install git, whatever git is. Do the git thing."
 
 A skill for building with agents in any software or media field, when the prompt is still in everyday words.
 
-The agent restates your goal in its own words, offers one rewritten prompt in the precise terms of the field, then builds the smallest runnable core on a shared git checkpoint and proves it by running it.
+The agent restates your goal in its own words. On a fuzzy request it offers one rewritten prompt in the precise terms of the field, then waits. On a request that is already precise, it builds the smallest runnable core on a shared git checkpoint and proves it by running it.
 
 ## Loop
 
-1. **In your own words** — goals and problem, in the same message as the reframe.
-2. **Reframe** — for a fuzzy request, the expert terms and one rewritten prompt, in that same message. The form lives in this repo. An installed `/in-your-own-words`, `/reframe`, or `/sharpen` takes the step only when the user invokes it.
-3. **Checkpoint** — one atomic commit per reason, every worker on the same commit. The message says why, and the code in it follows clean code.
-4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. Polish after you pick.
-5. **Evidence** — tests, captures, traces from the running product.
-6. **Pyramid** — a repeated mistake climbs into the repo: design, then checks, then runtime evidence, prose last.
-7. **Bible** — one short file so the next session starts aligned.
+1. **In your own words** — goals and problem, in the user's language.
+2. **Reframe** — for a fuzzy request, two or three field terms, the reading those words support, and one rewritten prompt, in that same message. The form lives in this repo and still runs when `/in-your-own-words`, `/reframe`, or `/sharpen` is also invoked. A precise request skips this step and starts the build.
+3. **Checkpoint** — mixed work is cut into one-reason commits. The baseline is the latest commit where the core loop runs. Every worker sits on that commit.
+4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. When the accepted prompt names the options, build each one. When the direction is still open, 3 to 5 scrappy prototypes, then one pick. Polish after you pick.
+5. **Evidence** — for each behavior the accepted prompt names, a screenshot, a recording, or a test log from the running product.
+6. **Pyramid** — a repeated mistake climbs into the repo: a design boundary and the check that protects it, then runtime evidence, prose last.
+7. **Bible** — before the session ends, one short file with the accepted vocabulary, so the next session starts aligned.
 
 ## Install
 
@@ -24,7 +26,7 @@ npx skills add nbonelli/do-the-git-thing
 
 Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing).
 
-Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.1.0`.
+Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.2.0`.
 
 Or copy this folder (the one that contains `SKILL.md`) to:
 
