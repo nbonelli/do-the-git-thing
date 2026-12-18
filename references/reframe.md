@@ -4,7 +4,7 @@ Follow this on the same turn as step 1 of [`SKILL.md`](../SKILL.md), when the re
 
 Put the restatement, the terms, and one rewritten prompt in that single message, in the user's language. Building starts after the user accepts the message or edits the prompt.
 
-`/in-your-own-words`, `/reframe`, and `/sharpen` (pstack) are the full versions of steps 1 and 2. When the user invokes one, follow that skill. Otherwise run the form below.
+Run the form below. It is this skill's own restatement, expert terms, and deeper prompt, and it runs with no other skill installed. When the user invokes an installed `/in-your-own-words`, `/reframe`, or `/sharpen`, that skill does this step.
 
 ## Form
 

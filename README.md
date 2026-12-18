@@ -1,3 +1,5 @@
+[![skills.sh](https://skills.sh/b/nbonelli/do-the-git-thing)](https://skills.sh/nbonelli/do-the-git-thing)
+
 # do-the-git-thing
 
 > "Install git, whatever git is. Do the git thing."
@@ -9,7 +11,7 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 ## Loop
 
 1. **In your own words** — goals and problem, in the same message as the reframe.
-2. **Reframe** — for a fuzzy request, the expert terms and one rewritten prompt, in that same message. `/reframe` and `/sharpen` are the full versions of this step.
+2. **Reframe** — for a fuzzy request, the expert terms and one rewritten prompt, in that same message. The form lives in this repo. An installed `/in-your-own-words`, `/reframe`, or `/sharpen` takes the step only when the user invokes it.
 3. **Checkpoint** — one atomic commit per reason, every worker on the same commit. The message says why, and the code in it follows clean code.
 4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. Polish after you pick.
 5. **Evidence** — tests, captures, traces from the running product.
@@ -21,6 +23,8 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 ```bash
 npx skills add nbonelli/do-the-git-thing
 ```
+
+Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.1.0`.
 
 Or copy this folder (the one that contains `SKILL.md`) to:
 

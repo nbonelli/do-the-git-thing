@@ -13,7 +13,7 @@ Step 1 and step 2 are one message. Step 1 opens a new session and any turn where
 
 ### 1. In your own words
 
-Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use the user's language. `/in-your-own-words` is this step.
+Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use the user's language. This step is the whole of `/in-your-own-words`, written here.
 
 **Done when:** the message states the goal and the problem in the user's language.
 
