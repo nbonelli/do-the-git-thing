@@ -18,10 +18,8 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 
 ## Install
 
-Once this repo is on GitHub:
-
 ```bash
-npx skills add BonelliNathan/do-the-git-thing
+npx skills add nbonelli/do-the-git-thing
 ```
 
 Or copy this folder (the one that contains `SKILL.md`) to:
