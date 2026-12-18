@@ -8,8 +8,8 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 
 ## Loop
 
-1. **In your own words** — goals and problem, then wait.
-2. **Reframe** — expert terms for a fuzzy request, then one rewritten prompt. `/reframe` and `/sharpen` are the full versions of this step.
+1. **In your own words** — goals and problem, in the same message as the reframe.
+2. **Reframe** — for a fuzzy request, the expert terms and one rewritten prompt, in that same message. `/reframe` and `/sharpen` are the full versions of this step.
 3. **Checkpoint** — one atomic commit per reason, every worker on the same commit. The message says why, and the code in it follows clean code.
 4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. Polish after you pick.
 5. **Evidence** — tests, captures, traces from the running product.

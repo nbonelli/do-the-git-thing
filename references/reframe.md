@@ -1,8 +1,8 @@
 # Reframe
 
-Follow this when step 2 of [`SKILL.md`](../SKILL.md) fires: the confirmed intent is informal, ambiguous, or could name more than one problem.
+Follow this on the same turn as step 1 of [`SKILL.md`](../SKILL.md), when the request is informal, ambiguous, or could name more than one problem.
 
-Hand back one rewritten prompt in the user's language. The build waits until they accept it or edit it.
+Put the restatement, the terms, and one rewritten prompt in that single message, in the user's language. Building starts after the user accepts the message or edits the prompt.
 
 `/in-your-own-words`, `/reframe`, and `/sharpen` (pstack) are the full versions of steps 1 and 2. When the user invokes one, follow that skill. Otherwise run the form below.
 

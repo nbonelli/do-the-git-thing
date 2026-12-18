@@ -7,7 +7,7 @@ Fix the inner loop before you scale the outer loop.
 
 The field is the one the user brought: an interface, a service, a desktop tool, a 3D scene, an edit, a game, or another craft. Use that field's words, its tunable constants, and its notion of a result someone can operate.
 
-Step 1 opens a new session and any turn where the goal drifts. A correction inside an accepted prompt continues at the build step it changes. Edits, commits, and new agent tasks wait until the user has accepted the restatement and, when step 2 fired, the rewritten prompt.
+Step 1 and step 2 are one message. Step 1 opens a new session and any turn where the goal drifts. A correction inside an accepted prompt continues at the build step it changes. Edits, commits, and new agent tasks wait until the user has accepted that message.
 
 ## Align
 
@@ -15,13 +15,13 @@ Step 1 opens a new session and any turn where the goal drifts. A correction insi
 
 Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use the user's language. `/in-your-own-words` is this step.
 
-**Done when:** the user confirms the restatement, or corrects it and your restatement of that correction matches what they just said.
+**Done when:** the message states the goal and the problem in the user's language.
 
 ### 2. Reframe
 
-When the confirmed intent is informal, ambiguous, or could name more than one problem, follow [`references/reframe.md`](references/reframe.md) and hand back one rewritten prompt.
+On that same turn, when the request is informal, ambiguous, or could name more than one problem, follow [`references/reframe.md`](references/reframe.md). The field's terms and the one rewritten prompt sit in that same message.
 
-**Done when:** the user accepts that prompt or edits it, and later steps use those words. When the intent is already one precise problem, later steps use it as the accepted prompt.
+**Done when:** that message holds the restatement and, for a fuzzy request, the field's terms plus one rewritten prompt. A request that is already one precise problem adds nothing here, and later steps use the user's words.
 
 ## Build
 
