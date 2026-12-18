@@ -2,7 +2,7 @@
 
 > "Install git, whatever git is. Do the git thing."
 
-A skill for building with agents when the prompt is still in everyday words.
+A skill for building with agents in any software or media field, when the prompt is still in everyday words.
 
 The agent restates your goal in its own words, offers one rewritten prompt in the precise terms of the field, then builds the smallest runnable core on a shared git checkpoint and proves it by running it.
 
@@ -11,7 +11,7 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 1. **In your own words** — goals and problem, then wait.
 2. **Reframe** — expert terms for a fuzzy request, then one rewritten prompt. `/reframe` and `/sharpen` are the full versions of this step.
 3. **Checkpoint** — one commit, every worker on it.
-4. **Core loop** — playable or runnable mechanic, live debug constants, a reference you can point at. Polish after you pick.
+4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. Polish after you pick.
 5. **Evidence** — tests, captures, traces from the running product.
 6. **Pyramid** — a repeated mistake climbs into the repo: design, then checks, then runtime evidence, prose last.
 7. **Bible** — one short file so the next session starts aligned.

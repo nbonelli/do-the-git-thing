@@ -13,7 +13,7 @@ Encode the class at the highest layer that can express it. Pair a design boundar
 
 ## Design
 
-Give a nuance-heavy primitive a narrow API, and call that API from product code. A raw `useEffect` scattered through product code is the shape this replaces: one framework helper, and a lint error that names the helper. Separate execution environments with top-level directories (`server/` and `client/`, `main/` and `renderer/`). Fail the check when an import crosses a forbidden boundary.
+Give a nuance-heavy primitive a narrow API, and call that API from product code. The primitive is the one this field misuses: a raw effect hook in UI code, an unbound light in a scene, a destructive trim on a timeline. One helper, and a check whose error names that helper. Separate execution environments with top-level directories (`server/` and `client/`, `main/` and `renderer/`, `source/` and `output/`). Fail the check when an import or a write crosses a forbidden boundary.
 
 ## Static checks
 

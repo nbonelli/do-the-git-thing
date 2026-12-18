@@ -1,9 +1,11 @@
 ---
 name: do-the-git-thing
-description: "Align, reframe, and ship agent-built work. Use when vibe-coding a prototype or a game, when a prompt is rough or could mean more than one thing, when parallel agents need one git checkpoint, or when a repeated agent mistake should become a deterministic check."
+description: "Align, reframe, and ship agent-built work in the user's field. Use when prototyping any software or media, when a prompt is rough or could mean more than one thing, when parallel agents need one git checkpoint, or when a repeated agent mistake should become a deterministic check."
 ---
 
 Fix the inner loop before you scale the outer loop.
+
+The field is the one the user brought: an interface, a service, a desktop tool, a 3D scene, an edit, a game, or another craft. Use that field's words, its tunable constants, and its notion of a result someone can operate.
 
 Step 1 opens a new session and any turn where the goal drifts. A correction inside an accepted prompt continues at the build step it changes. Edits, commits, and new agent tasks wait until the user has accepted the restatement and, when step 2 fired, the rewritten prompt.
 
@@ -31,13 +33,13 @@ When the project has no git baseline, the tree is an uncommitted experiment, or 
 
 ### 4. Core loop
 
-Build the smallest playable or runnable core loop before polish, styling, or surrounding infrastructure. When the direction is still open, build 3 to 5 separate scrappy prototypes and let the user pick. Expose the constants that change the feel (timing, forces, thresholds, layout) on a live debug surface, such as an F5 panel. Anchor the target to a concrete reference the user can point at: an image, a recording, or a working example. After each prototype, ask whether the core experience actually works.
+Build the smallest operable core loop before polish or surrounding infrastructure: the click path, command, frame, or scene a person can actually use. When the direction is still open, build 3 to 5 separate scrappy prototypes and let the user pick. Expose the constants that change the result in this field on a live debug surface (a panel, sliders, or flags). Anchor the target to a concrete reference the user can point at: an image, a clip, a recording, or a working example. After each prototype, ask whether the core actually does the job.
 
-**Done when:** the loop runs end to end, those constants are tunable while it runs, a reference or an explicit acceptance target exists, and the user has judged the loop before polish starts.
+**Done when:** the slice runs end to end, those constants are tunable while it runs, a reference or an explicit acceptance target exists, and the user has judged the slice before polish starts.
 
 ### 5. Evidence
 
-Run the artifact. Tests, screenshots, recordings, DevTools traces, and state diagrams are the proof that behavior matches the accepted prompt and the reference.
+Put the artifact in operation: the app, the command, the frame, or the cut. Tests, screenshots, recordings, inspector traces, and state diagrams are the proof that behavior matches the accepted prompt and the reference.
 
 **Done when:** that evidence covers each behavior the accepted prompt names.
 
@@ -51,7 +53,7 @@ When a fix corrects a class of mistake, follow [`references/trust-pyramid.md`](r
 
 ### 7. Bible
 
-Keep one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the core loop, the accepted vocabulary, the references, and a feature map of the user-facing surfaces. Put a repeated correction into a skill or a CLI at the highest pyramid layer that can hold it.
+Keep one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the core loop, the accepted vocabulary, the references, and a feature map of what a person actually operates. Put a repeated correction into a skill or a CLI at the highest pyramid layer that can hold it.
 
 **Done when:** a new session can orient from the bible in one read, and a repeated correction has a deterministic home when one can exist.
 
