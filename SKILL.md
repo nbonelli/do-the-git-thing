@@ -64,3 +64,5 @@ Keep one short repo-local bible (`BIBLE.md` or `docs/bible.md`): the goal, the c
 **Root cause.** A comment states an invariant that types and names cannot carry. The fix changes the cause. The lint message names the pattern to use.
 
 **Swarm.** Before spawning a second worker, read the Swarm section of [`references/checkpoint.md`](references/checkpoint.md).
+
+**Atomic.** Before each commit, follow [`references/commits.md`](references/commits.md). One commit carries one reason, the message states it, and the core loop still runs at that commit.

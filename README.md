@@ -10,7 +10,7 @@ The agent restates your goal in its own words, offers one rewritten prompt in th
 
 1. **In your own words** — goals and problem, then wait.
 2. **Reframe** — expert terms for a fuzzy request, then one rewritten prompt. `/reframe` and `/sharpen` are the full versions of this step.
-3. **Checkpoint** — one commit, every worker on it.
+3. **Checkpoint** — one atomic commit per reason, every worker on the same commit. The message says why, and the code in it follows clean code.
 4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. Polish after you pick.
 5. **Evidence** — tests, captures, traces from the running product.
 6. **Pyramid** — a repeated mistake climbs into the repo: design, then checks, then runtime evidence, prose last.
@@ -36,6 +36,7 @@ Or copy this folder (the one that contains `SKILL.md`) to:
 SKILL.md
 references/reframe.md
 references/checkpoint.md
+references/commits.md
 references/trust-pyramid.md
 ```
 
@@ -43,7 +44,7 @@ references/trust-pyramid.md
 
 ## Credit
 
-Practices from xQc's coding streams, Lauren Tan (`@poteto`), Thariq Shihipar, and Thibault Sottiaux. Steps 1 and 2 follow pstack's `/in-your-own-words`, `/reframe`, and `/sharpen`. Written with Matt Pocock's writing-for-agents.
+Practices from xQc's coding streams, Lauren Tan (`@poteto`), Thariq Shihipar, and Thibault Sottiaux. Steps 1 and 2 follow pstack's `/in-your-own-words`, `/reframe`, and `/sharpen`. Commit shape follows atomic commits and Robert C. Martin's clean code. Written with Matt Pocock's writing-for-agents.
 
 ## License
 
