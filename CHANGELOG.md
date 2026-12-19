@@ -2,7 +2,7 @@
 
 All notable changes to this skill are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [v0.3.0] - Unreleased
+## [v0.3.0] - 2026-12-19
 
 ### Added
 
@@ -15,6 +15,7 @@ All notable changes to this skill are listed here. The format follows [Keep a Ch
 - `evals/triggers.json` with should-trigger and near-miss prompts, in French and English.
 - `validate-skill` GitHub Action: frontmatter, description length, `SKILL.md` size, reference links, and eval JSON.
 - Demo GIF in the README and a before / after comparison.
+- xQc "do the git thing" header GIF in the README.
 
 ### Changed
 

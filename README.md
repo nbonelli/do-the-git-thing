@@ -50,7 +50,7 @@ Clear parts are never rewritten or questioned. Only the fuzzy parts get field wo
 npx skills add nbonelli/do-the-git-thing
 ```
 
-Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing). Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.2.0`.
+Listed on [skills.sh](https://www.skills.sh/nbonelli/do-the-git-thing). Pin a release with `npx skills add nbonelli/do-the-git-thing@v0.3.0`.
 
 Or copy this folder (the one that contains `SKILL.md`) to:
 
