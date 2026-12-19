@@ -8,6 +8,11 @@
 
 > "Install git, whatever git is. Do the git thing."
 
+<p align="center">
+  <img src="assets/xqc-do-the-git-thing.gif" alt="xQc: do the git thing — I don't know what it is, but just do that" width="480" /><br />
+  <sub>Clip: <a href="https://xqc.academy/git/do-the-git-thing">xqc.academy/git/do-the-git-thing</a></sub>
+</p>
+
 **Turn rough, multi-part, everyday-language prompts into precise work in your field, validate once, then build and prove it runs.**
 
 ![Demo: a multi-part prompt is split, the fuzzy part is translated into field terms, one validation, then build, proof, and a git checkpoint](assets/demo.gif)
