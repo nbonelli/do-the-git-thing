@@ -1,42 +1,35 @@
 ---
 name: do-the-git-thing
-description: "Turns rough, multi-part, or everyday-language requests into precise work in the user's field, then builds and proves them. Use when starting a feature, prototype, or vibe-coding session whose prompt is vague (\"make it nicer\", \"rends ça plus moderne\", \"do the git thing\"), bundles several changes or topics, or mixes clear and fuzzy parts, in any software or media field. Not for a clear, small fix that already names what to change and how to check it, such as a typo, a rename, or a one-line bug fix."
-when_to_use: "Example requests: \"donne une lumière sympa à la scène\"; \"make the save feel instant, no spinner hell\"; \"ajoute un bouton Export CSV, garde le thème sombre, et rends la page plus moderne\"; \"I want to vibe-code a small game but I don't know where to start\"."
+description: "Turns rough, multi-part, or everyday-language requests into precise work in the user's field, then builds and proves them. Use for a new feature, prototype, or vibe-coding session, and for a vague critique or subjective tweak of existing work (\"looks weak\", \"make it hit harder\", \"feels off\", \"more punch\", \"rends ça plus moderne\", \"do the git thing\"), in any software or media field: video, cards, UI, 3D, or code. Also use when the prompt bundles several changes or topics, or mixes clear and fuzzy parts. Not for a clear, small fix that already names what to change and how to check it, such as a typo, a rename, or a one-line bug fix."
+when_to_use: "Example requests: \"the opening visual effect looks weak, make it hit harder\"; \"donne une lumière sympa à la scène\"; \"make the save feel instant, no spinner hell\"; \"the intro feels off, give it more punch\"; \"ajoute un bouton Export CSV, garde le thème sombre, et rends la page plus moderne\"; \"I want to vibe-code a small game but I don't know where to start\"."
 ---
 
-Fix the inner loop before you scale the outer loop.
+**Precedence.** Any local edit, polish, or build skill, any `AGENT.md` routing line, and any habit of building on the first turn wait until Detect and Align have finished.
 
-The field is the one the user brought: an interface, a service, a desktop tool, a 3D scene, an edit, a game, or another craft. Use that field's words, its tunable constants, and its notion of a result someone can operate.
+**Late load.** If this file is opened mid-turn, after a diagnosis or another skill, and any item is still underspecified and not accepted: stop now, write nothing to disk (including logs, feedback files, and notes), read the rest of this file and [`references/reframe.md`](references/reframe.md), and end the turn on the Align message.
 
 ## Detect
 
-On a new session and any turn whose goal is a new problem, fill three slots for each item from the user's words, earlier accepted messages, and discovery reads:
+On a new session and any turn that raises a new problem, including a critique of existing work, fill three slots for each item from the user's words, earlier accepted messages, and discovery reads:
 
 - **Object** — what changes
 - **Change** — the new behavior, value, or treatment
 - **Check** — the observation that shows the change landed
 
-A discovery read may fill Object. Change fills only when the request names the new behavior, value, or treatment. Check fills when the request names the observation, or when the named change is itself the observation: a value, a rename, a flag. A convention found in the files is a reading for Align, and leaves Change empty. A slot filled only by guessing is empty. Two fills that would change the build leave the item underspecified.
+A discovery read may fill Object. Change fills only when the request names the new behavior, value, or treatment; a taste or impact verdict ("looks weak", "hit harder") leaves Change empty. Check fills when the request names the observation, or when the named change is itself the observation: a value, a rename, a flag. A convention found in the files is a reading for Align, and leaves Change empty. A slot filled only by guessing is empty. Two fills that would change the build leave the item underspecified.
 
-An item is specified when all three slots fill and one build follows. A request whose items are all specified continues at [`references/build.md`](references/build.md) on this turn. A request with at least one underspecified item goes through Split, then Align. The tree stays as it is until the user accepts that message. This turn ends on that message.
-
-A correction inside an accepted prompt continues at the build step it changes.
-
-**Done when:** each item's slots are filled or named empty, and the tree is unchanged.
+An item is specified when all three slots fill and one build follows. A request whose items are all specified continues at [`references/build.md`](references/build.md) on this turn. A request with at least one underspecified item goes through Split, then Align. The tree stays as it is until the user accepts that message. This turn ends on that message. A correction inside an accepted prompt continues at the build step it changes.
 
 ## Split
 
-When the prompt holds more than one change, topic, or field, split it into atomic items before Align. One item is one object, one change, and one check.
+When the prompt holds more than one change, topic, or field, split it into atomic items before Align. One item is one object, one change, and one check. A single-item prompt skips the list.
 
 ```
 Items:
 1. <item> — Object / Change / Check — field: <field> — clear | fuzzy
-2. <item> — Object / Change / Check — field: <field> — clear | fuzzy
 ```
 
 Keep this numbered list visible, updated with each item's status, until Evidence has a proof for every item.
-
-**Done when:** every request in the prompt appears exactly once in the list, no item mixes two reasons, and each item is marked clear or fuzzy.
 
 ## Align
 

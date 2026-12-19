@@ -55,6 +55,11 @@
       "why": "repeated agent mistake"
     },
     {
+      "query": "the opening caption reveal looks weak, make it hit harder",
+      "should_trigger": true,
+      "why": "vague visual critique on existing video edit, no treatment named"
+    },
+    {
       "query": "Add a /health endpoint to the API that returns 200 and the version. Done when curl shows it.",
       "should_trigger": false,
       "why": "precise small request: clear micro-scope, must not over-trigger"
