@@ -2,6 +2,8 @@
 
 Follow this after Detect has marked the request specified, or after the user has accepted the align message or edited the rewritten prompt.
 
+When the request was split into items, keep the numbered Split list from [`SKILL.md`](../SKILL.md) visible and update each item's status through Evidence.
+
 ## 3. Checkpoint
 
 When the project has no git baseline, the tree is an uncommitted experiment, or workers are on different commits, follow [`checkpoint.md`](checkpoint.md).
@@ -18,7 +20,7 @@ Build the smallest operable core loop before polish or surrounding infrastructur
 
 Put the artifact in operation: the app, the command, the frame, or the cut. For each behavior the accepted prompt names, keep one artifact from the running product: a screenshot, a recording, or a test log.
 
-**Done when:** every named behavior has that artifact, and the artifact matches the accepted prompt and the reference.
+**Done when:** every named behavior and every item of the Split list has that artifact, and the artifact matches the accepted prompt and the reference.
 
 ## 6. Pyramid
 

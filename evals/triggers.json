@@ -1,0 +1,93 @@
+{
+  "skill": "do-the-git-thing",
+  "runs_per_query": 3,
+  "pass_threshold": 0.5,
+  "note": "A query passes when a should_trigger query loads SKILL.md in more than half the runs, or a should-not-trigger query does so in less than half. Manual /do-the-git-thing invocation does not count.",
+  "queries": [
+    {
+      "query": "donne une lumière sympa à la scène",
+      "should_trigger": true,
+      "why": "fuzzy FR, 3D lighting"
+    },
+    {
+      "query": "rends la page d'accueil plus moderne et plus rapide",
+      "should_trigger": true,
+      "why": "fuzzy FR, two adjectives"
+    },
+    {
+      "query": "make the save feel instant, no spinner hell",
+      "should_trigger": true,
+      "why": "fuzzy EN, frontend"
+    },
+    {
+      "query": "ajoute un bouton Export CSV dans le header, garde le thème sombre actuel, et rends la page plus moderne",
+      "should_trigger": true,
+      "why": "multi-part FR, mixed clear and fuzzy"
+    },
+    {
+      "query": "add a dark mode, fix the cart bug, and make the checkout faster",
+      "should_trigger": true,
+      "why": "multi-part EN"
+    },
+    {
+      "query": "je veux prototyper un petit jeu 3D, je sais pas trop par où commencer",
+      "should_trigger": true,
+      "why": "prototype FR"
+    },
+    {
+      "query": "do the git thing",
+      "should_trigger": true,
+      "why": "named phrase"
+    },
+    {
+      "query": "let's vibe-code a landing page, make it feel premium",
+      "should_trigger": true,
+      "why": "vibe coding EN"
+    },
+    {
+      "query": "l'API est trop lente, rends-la rapide",
+      "should_trigger": true,
+      "why": "fuzzy FR, backend performance"
+    },
+    {
+      "query": "the agent keeps using useEffect wrong, make it stop",
+      "should_trigger": true,
+      "why": "repeated agent mistake"
+    },
+    {
+      "query": "Add a /health endpoint to the API that returns 200 and the version. Done when curl shows it.",
+      "should_trigger": false,
+      "why": "precise small request: clear micro-scope, must not over-trigger"
+    },
+    {
+      "query": "fix the typo 'recieve' in README.md",
+      "should_trigger": false,
+      "why": "trivial clear fix"
+    },
+    {
+      "query": "rename the variable usr to user in src/auth.ts",
+      "should_trigger": false,
+      "why": "trivial clear rename"
+    },
+    {
+      "query": "explique-moi ce que fait git rebase",
+      "should_trigger": false,
+      "why": "question about git, no build"
+    },
+    {
+      "query": "écris le message de commit pour ce diff",
+      "should_trigger": false,
+      "why": "commit message help, adjacent skill"
+    },
+    {
+      "query": "relis cette PR et dis-moi s'il y a des bugs",
+      "should_trigger": false,
+      "why": "code review"
+    },
+    {
+      "query": "what is the difference between padding and margin?",
+      "should_trigger": false,
+      "why": "concept question"
+    }
+  ]
+}
