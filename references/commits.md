@@ -1,6 +1,6 @@
 # Atomic commits
 
-Follow this before every commit. The checkpoint protocol lives in [`checkpoint.md`](checkpoint.md). Garden and Root cause live in [`SKILL.md`](../SKILL.md). This file is how a commit is cut, and what the lines inside it owe clean code.
+Follow this before every commit. The checkpoint protocol lives in [`checkpoint.md`](checkpoint.md). Garden and Root cause live in [`build.md`](build.md). This file is how a commit is cut, and what the lines inside it owe clean code.
 
 **Done when:** the commit has one reason, contains only the hunks that reason needs, the message states that reason, the core loop still runs at that commit, and every clean-code rule below holds for the lines the commit keeps. A scrappy prototype commit is done when it has one reason, keeps credentials off the commit, and the prototype runs.
 

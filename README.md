@@ -6,12 +6,12 @@
 
 A skill for building with agents in any software or media field, when the prompt is still in everyday words.
 
-The agent restates your goal in its own words. On a fuzzy request it offers one rewritten prompt in the precise terms of the field, then waits. On a request that is already precise, it builds the smallest runnable core on a shared git checkpoint and proves it by running it.
+The agent first checks whether the request names the object, the change, and the check. A specified request builds the smallest runnable core on a shared git checkpoint and proves it by running it. An underspecified request gets one short reply: the goal in your words, two or three field terms, and one rewritten prompt. The turn ends there. Build starts after you accept.
 
 ## Loop
 
 1. **In your own words** — goals and problem, in the user's language.
-2. **Reframe** — for a fuzzy request, two or three field terms, the reading those words support, and one rewritten prompt, in that same message. The form lives in this repo and still runs when `/in-your-own-words`, `/reframe`, or `/sharpen` is also invoked. A precise request skips this step and starts the build.
+2. **Reframe** — for an underspecified request, two or three field terms, the reading those words support, and one short rewritten prompt, in that same first message. The form lives in this repo and still runs when `/in-your-own-words`, `/reframe`, or `/sharpen` is also invoked. A specified request fills the object, the change, and the check; it skips this step and starts the build.
 3. **Checkpoint** — mixed work is cut into one-reason commits. The baseline is the latest commit where the core loop runs. Every worker sits on that commit.
 4. **Core loop** — the smallest slice a person can operate in that field, live debug constants, a reference you can point at. When the accepted prompt names the options, build each one. When the direction is still open, 3 to 5 scrappy prototypes, then one pick. Polish after you pick.
 5. **Evidence** — for each behavior the accepted prompt names, a screenshot, a recording, or a test log from the running product.
@@ -39,12 +39,13 @@ Or copy this folder (the one that contains `SKILL.md`) to:
 ```text
 SKILL.md
 references/reframe.md
+references/build.md
 references/checkpoint.md
 references/commits.md
 references/trust-pyramid.md
 ```
 
-`SKILL.md` is what the agent loads. The reference files load only on the step that names them.
+`SKILL.md` is what the agent loads. On an underspecified request it holds Detect and Align. `references/build.md` loads after the request is specified, or after you accept the rewritten prompt. The other reference files load only on the step that names them.
 
 ## Credit
 
